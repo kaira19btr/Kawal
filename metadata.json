@@ -1,0 +1,6 @@
+{
+  "name": "KAWAL — Siklus Akuntabilitas Seleksi Mandiri PTN",
+  "description": "Kursi Kampus Bukan Komoditas: prototipe interaktif siklus akuntabilitas seleksi mandiri PTN berbasis 5 pilar (Kunci Diskresi, Auditabilitas Hasil, Wadah Pengawasan Publik, Aman Melapor, Lawan Pasar Perantara) dan 1 mekanisme tindak lanjut.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
